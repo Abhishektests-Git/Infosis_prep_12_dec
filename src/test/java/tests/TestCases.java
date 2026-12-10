@@ -1,8 +1,12 @@
+package tests;
 import org.testng.annotations.Test;
 
-public class TestCases {
+import base.BaseClass;
+
+public class TestCases extends BaseClass{
 	@Test
 	public void firstTest() {
 		System.out.println("FIRST TEST");
+		System.out.println(getDriver().getTitle());
 	}
 }
