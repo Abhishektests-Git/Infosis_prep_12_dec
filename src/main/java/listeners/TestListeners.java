@@ -26,7 +26,7 @@ public class TestListeners implements ITestListener {
 		test.get().log(Status.PASS, result.getMethod().getMethodName() + "passed");
 	}
 
-	public void onTestFaliure(ITestResult result) {
+	public void onTestFailure(ITestResult result) {
 		test.get().log(Status.FAIL, result.getThrowable());
 		String screenshotPath = CaptureScreenshot.capture(((BaseClass) result.getInstance()).getDriver(),
 				result.getMethod().getMethodName());
@@ -35,7 +35,7 @@ public class TestListeners implements ITestListener {
 
 	}
 
-	public void onTestSkip(ITestResult result) {
+	public void onTestSkipped(ITestResult result) {
 		test.get().log(Status.SKIP, result.getMethod().getMethodName() + " got skipped");
 	}
 	
