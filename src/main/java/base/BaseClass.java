@@ -13,7 +13,7 @@ import utils.ConfigLoader;
 public class BaseClass {
 	private static ThreadLocal<WebDriver> threadDriver = new ThreadLocal<WebDriver>();
 
-	protected WebDriver getDriver() {
+	public WebDriver getDriver() {
 		return threadDriver.get();
 	}
 
