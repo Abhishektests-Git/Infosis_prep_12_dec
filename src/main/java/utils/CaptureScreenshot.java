@@ -17,7 +17,7 @@ public class CaptureScreenshot {
 	public static String capture(WebDriver driver, String fileName) {
 		String timeStamp=LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd_HHmmss"));
 		File sourceFile=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-		Path filePath=Paths.get(System.getProperty("user.dir"),"screenshots"+fileName+"_"+timeStamp+".png");
+		Path filePath=Paths.get(System.getProperty("user.dir"),"screenshots",fileName+"_"+timeStamp+".png");
 		try {Files.createDirectories(filePath.getParent());
 			Files.copy(sourceFile.toPath(),filePath );
 				}
