@@ -11,7 +11,6 @@ import java.time.format.DateTimeFormatter;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.devtools.latest.page.model.Screenshot;
 
 public class CaptureScreenshot {
 	public static String capture(WebDriver driver, String fileName) {
