@@ -16,6 +16,6 @@ public class TestCases extends BaseClass{
 		List<String> allProducts= landingPage.getDisplayProductNames();
 		System.out.println(allProducts.toString());
 //		System.out.println(allProducts.size());
-		Assert.assertEquals(allProducts.size(), "30");;
+		Assert.assertEquals(allProducts.size(), 30);
 	}
 }
