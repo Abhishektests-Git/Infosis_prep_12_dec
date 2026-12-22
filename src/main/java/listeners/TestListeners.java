@@ -30,7 +30,7 @@ public class TestListeners implements ITestListener {
 		test.get().log(Status.FAIL, result.getThrowable());
 		String screenshotPath = CaptureScreenshot.capture(((BaseClass) result.getInstance()).getDriver(),
 				result.getMethod().getMethodName());
-		test.get().fail("screenshot on faliure",
+		test.get().fail("screenshot on failure",
 				MediaEntityBuilder.createScreenCaptureFromPath(screenshotPath).build());
 
 	}

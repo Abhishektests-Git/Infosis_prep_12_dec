@@ -20,7 +20,7 @@ public class BasePage {
 		wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
 	}
 
-	public WebElement waitForVisiblity(By locator) {
+	public WebElement waitForVisibility(By locator) {
 		return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
 	}
 	
@@ -33,12 +33,12 @@ public class BasePage {
 	}
 	
 	public void type(By locator,String text) {
-		WebElement textBox= waitForVisiblity(locator);
+		WebElement textBox= waitForVisibility(locator);
 		textBox.clear();
 		textBox.sendKeys(text);
 	}
 	
-	public String getTextCont(By locactor) {
-		return waitForVisiblity(locactor).getText();
+	public String getTextCont(By locator) {
+		return waitForVisibility(locator).getText();
 	}
 }
